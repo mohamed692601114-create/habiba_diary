@@ -1,0 +1,45 @@
+:root {
+  /* Official HABIBA Color Palette */
+  --rose-pink: #ec4899;
+  --rose-deep: #be185d;
+  --rose-dark: #831843;
+  --baby-pink: #fbcfe8;
+  --soft-blush: #fdf2f8;
+  --petal-pink: #f9a8d4;
+  --plum-text: #4a1533;
+  --muted-rose: #7c4d67;
+  --white: #ffffff;
+
+  /* Gradients */
+  --grad-primary: linear-gradient(135deg, #f472b6 0%, #db2777 100%);
+  --grad-title: linear-gradient(180deg, #e11d74 0%, #9d174d 100%);
+  --grad-glass: linear-gradient(145deg, rgba(255, 255, 255, 0.82), rgba(253, 224, 239, 0.68));
+  --grad-bg-overlay: linear-gradient(90deg, rgba(253, 224, 239, 0.72) 0%, rgba(253, 224, 239, 0.25) 55%, rgba(253, 224, 239, 0.1) 100%);
+
+  /* Glassmorphism & Shadows */
+  --glass-bg: rgba(255, 245, 250, 0.74);
+  --glass-border: rgba(255, 255, 255, 0.82);
+  --shadow-soft: 0 10px 30px rgba(190, 24, 93, 0.12);
+  --shadow-glow: 0 8px 24px rgba(236, 72, 153, 0.35);
+  --shadow-card: 0 12px 32px rgba(131, 24, 67, 0.14);
+
+  /* Typography */
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-script: 'Dancing Script', cursive;
+  --font-sans: 'Poppins', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-arabic: 'Cairo', 'Tajawal', sans-serif;
+
+  /* Radii */
+  --radius-pill: 9999px;
+  --radius-card: 22px;
+  --radius-md: 14px;
+
+  /* Transitions */
+  --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+[dir="rtl"] {
+  --font-sans: 'Cairo', 'Tajawal', sans-serif;
+  --font-display: 'Cairo', 'Playfair Display', serif;
+  --grad-bg-overlay: linear-gradient(270deg, rgba(253, 224, 239, 0.72) 0%, rgba(253, 224, 239, 0.25) 55%, rgba(253, 224, 239, 0.1) 100%);
+}
